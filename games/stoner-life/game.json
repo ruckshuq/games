@@ -2,7 +2,7 @@
  "name": "Stoner Life Src", "kind": "Mod", "tagline": "Half-Life: Source from start to finish, except Gordon carries three vapes and a blunt.",
  "colors": {"bg": "#1f2c2a", "deep": "#17211f", "accent": "#79e05a", "text": "#e9ede4"},
  "hero": {"img": "play-delirious.webp", "alt": "The Black Mesa lobby bending and tinted green, with a lit blunt in hand."},
- "download": {"label": "Download installer", "url": "https://github.com/ruckshuq/stoner-life-src/releases/latest/download/StonerLifeSrc-Setup.zip", "note": "30 MB. Needs Half-Life 2 and Half-Life: Source on Steam."},
+ "download": {"label": "Download installer", "url": "https://github.com/ruckshuq/stoner-life-src/releases/latest/download/StonerLifeSrc_Setup.exe", "note": "56 MB. Needs Half-Life 2 and Half-Life: Source on Steam."},
  "about": ["All four smokes work. They have batteries, oil and a charging cable, and each one does its own job. Smoke enough and Black Mesa bends, melts and grows very large heads.", "It installs as its own game in your Steam library, with its own saves, and changes nothing in Half-Life: Source."],
  "warn": "The trip effects flash, flicker and warp the whole screen. The mod is about cannabis and is meant for adults.",
  "sections": [
@@ -18,7 +18,7 @@
    {"img": "play-diamond-tag.webp", "alt": "Goofball was here graffiti on a wall.", "title": "Goofball was here", "text": "Small tags hidden in almost every level."}]}],
  "controls": [["V", "Take one out, or switch to the next"], ["Left mouse", "Hold to smoke"], ["Right mouse", "Black Diamond: preheat. Blunt: light it, then flick it"], ["R", "Charge and refill"], ["G", "Look at it"], ["B", "Put it away"]],
  "needs": ["Windows 10 or 11", "Steam, with Half-Life 2 and Half-Life: Source installed", "About 100 MB of free space"],
- "steps": ["Download the zip, right-click it and choose Extract All.", "Run Install Stoner Life Src and press Install.", "Restart Steam completely.", "Pick Stoner Life Src in your library and press Play."],
+ "steps": ["Download StonerLifeSrc_Setup.exe.", "Run it and follow the steps.", "Restart Steam completely.", "Pick Stoner Life Src in your library and press Play."],
  "help": [["Windows says \"Windows protected your PC\"", "The installer isn't signed. Choose More info, then Run anyway."], ["It isn't in my Steam library", "Close Steam from the Steam menu, Exit, and open it again."], ["How do I turn the smokes off?", "Main menu, MODS, untick Disposables."]],
  "links": [["The full Stoner Life page", "https://ruckshuq.github.io/stoner-life-src/"], ["Its GitHub project", "https://github.com/ruckshuq/stoner-life-src"]],
  "credits": "Extra music: \"Descent\" by <a href=\"https://www.scottbuckley.com.au\">Scott Buckley</a>, and \"Blue Turtles\" and \"TV River\" by <a href=\"https://devdolphin.itch.io/liminalatmospheric-music\">DevDolphin</a>, all <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, converted to MP3 and volume-matched. Half-Life and Source belong to Valve. This is a fan mod, not made or approved by Valve."
