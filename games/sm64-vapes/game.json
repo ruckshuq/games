@@ -1,0 +1,25 @@
+{
+ "name": "SM64 Disposables", "kind": "Mod", "tagline": "Super Mario 64 with five working vapes. Every one of them does something different.",
+ "colors": {"bg": "#0f6b66", "deep": "#0a4a47", "accent": "#ffd23f", "text": "#ffffff"},
+ "hero": {"img": "hero.webp", "alt": "Mario outside the castle breathing out a purple cloud with the Pixie Pod in his hand."},
+ "download": {"label": "Download installer", "url": "https://github.com/ruckshuq/games/releases/latest/download/sm64-disposables-setup.exe", "note": "Windows 10 or 11. You need your own Super Mario 64 (USA) ROM."},
+ "about": ["The vapes have batteries, oil and a charging cable, and they get Mario high. The rest of the game is the original, with proper PC controls: WASD to move and the mouse to look around.", "It's a switch, not a new game. Click MODS on the file select screen and turn Disposables on."],
+ "warn": "Getting high makes the picture wave and double. The mod is about cannabis and is meant for adults.",
+ "sections": [
+  {"title": "The five vapes", "layout": "cards", "items": [
+   {"img": "v1.webp", "alt": "Mario hitting the black dual tank.", "title": "1. Dual tank", "text": "Tank A lets you float, tank B makes you fast, and you can run both at once."},
+   {"img": "v2.webp", "alt": "Mario hitting the green Mad Labs.", "title": "2. Mad Labs", "text": "Three power levels: tiny, high jump and giant. The screen shows the battery."},
+   {"img": "v3.webp", "alt": "Mario hitting the Cali Clear.", "title": "3. Cali Clear", "text": "Pulls nearby coins to you."},
+   {"img": "v4.webp", "alt": "Mario hitting the black Pixie Pod.", "title": "4. Pixie Pod Black Diamond", "text": "The cloud knocks out enemies in front of you."},
+   {"img": "v5.webp", "alt": "Mario hitting the white Jeeter.", "title": "5. Jeeter", "text": "Heals you. No button on it, so there's no preheat."}]},
+  {"title": "In the game", "layout": "wide", "items": [
+   {"img": "giant.webp", "alt": "A giant Mario on the castle lawn.", "title": "Mad Labs on max", "text": "Giant Mario for about 20 seconds."},
+   {"img": "float.webp", "alt": "Mario floating in front of the castle.", "title": "Tank A", "text": "Hold jump and drift down."},
+   {"img": "high.webp", "alt": "The castle grounds doubled and tinted green.", "title": "Greened out", "text": "Hold a hit for six seconds and Mario coughs, and then this happens."},
+   {"img": "mods.webp", "alt": "The Mods menu with Disposables on.", "title": "The Mods menu", "text": "It sits next to Score, Copy and Erase on the file select screen."}]}],
+ "controls": [["W A S D", "Move"], ["Mouse", "Look around; it works in menus too"], ["Space", "Jump"], ["Left click or E", "Attack, grab"], ["Shift", "Crouch, ground pound"], ["Esc", "Pause, go back"], ["F or right click", "Hold to take a hit"], ["Q", "Preheat"], ["R", "Charge"], ["V", "Next vape"], ["1 to 5", "Pick a vape; press again to change its mode"]],
+ "needs": ["64-bit Windows 10 or 11", "An unchanged Super Mario 64 (USA) ROM, copied from a game you own", "An internet connection and 4 GB of free space during setup"],
+ "steps": ["Download the installer and run it.", "It looks for your ROM on your PC. If it can't find it, pick the file yourself.", "Press Install. It downloads the build tools, builds the game on your PC and cleans up after itself, so the first setup takes a while.", "Press Play, click MODS on the file select screen and turn Disposables on."],
+ "help": [["Windows says \"Windows protected your PC\"", "The installer isn't signed. Choose More info, then Run anyway."], ["Getting a ROM", "It has to be the USA version, copied from a cartridge you own with a cartridge reader. Keep it anywhere on your PC, zipped or not, and the installer looks for it by itself."], ["Why do I need a ROM?", "The art, music and levels belong to Nintendo, so they can't be in the download. The installer takes them from your copy."], ["Nothing happens when I press F", "Turn Disposables on in the Mods menu. If the battery is dead, press R to charge it."], ["Where are my saves?", "In %APPDATA%\\sm64ex. This version and SM64 PC share the same save file, but each keeps its own settings."], ["How do I remove it?", "Delete its folder, which is %LOCALAPPDATA%\\Programs\\SM64 Disposables unless you picked another one, and the shortcuts."]],
+ "credits": "Built from <a href=\"https://github.com/sm64pc/sm64ex\">sm64ex</a> by its contributors, with their 60 FPS patch. Vape models made in Blender for this mod. Super Mario 64 belongs to Nintendo and the vape names to their brands. This is a fan project, not made or approved by any of them."
+}

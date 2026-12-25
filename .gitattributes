@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.patch -text
+*.webp binary
+*.exe binary
+*.ico binary

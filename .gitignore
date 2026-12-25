@@ -1,0 +1,9 @@
+# game data and private files never belong here
+*.z64
+*.n64
+*.v64
+*.sav
+*.log
+sm64*.exe
+!dist/*-setup.exe
+__pycache__/

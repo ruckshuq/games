@@ -1,0 +1,15 @@
+{
+ "name": "SM64 PC", "kind": "PC port", "tagline": "Super Mario 64 running as a normal Windows game, at 60 FPS and in widescreen.",
+ "colors": {"bg": "#1d3f8f", "deep": "#142c66", "accent": "#ffd23f", "text": "#ffffff"},
+ "hero": {"img": "hero.webp", "alt": "Mario in Bob-omb Battlefield, next to a cannon and a pink Bob-omb."},
+ "download": {"label": "Download installer", "url": "https://github.com/ruckshuq/games/releases/latest/download/sm64-pc-setup.exe", "note": "Windows 10 or 11. You need your own Super Mario 64 (USA) ROM."},
+ "about": ["No mods in this one. It's the original game built for PC from the sm64ex project, with a 60 FPS option added, so there's no emulator to set up.", "It plays with a keyboard or a controller, in a window or full screen, and you can change every key."],
+ "sections": [{"title": "How it looks", "layout": "wide", "items": [
+   {"img": "castle.webp", "alt": "Mario outside the castle.", "title": "Widescreen", "text": "The picture fills whatever window size you give it."},
+   {"img": "jump.webp", "alt": "Mario in mid-jump on the castle lawn.", "title": "60 FPS", "text": "Smooth motion is on from the start. You can switch it off under Options, Display."}]}],
+ "controls": [["W A S D", "Move"], ["L", "Jump"], [",", "Punch, grab, dive"], ["K", "Crouch, ground pound"], ["Arrow keys", "Camera"], ["Right Shift", "Change camera; in the pause menu, open Options"], ["Space", "Start, pause"]],
+ "needs": ["64-bit Windows 10 or 11", "An unchanged Super Mario 64 (USA) ROM, copied from a game you own", "An internet connection and 4 GB of free space during setup"],
+ "steps": ["Download the installer and run it.", "It looks for your ROM on your PC. If it can't find it, pick the file yourself.", "Press Install. It downloads the build tools, builds the game on your PC and cleans up after itself, so the first setup takes a while.", "Press Play, or use the desktop shortcut."],
+ "help": [["Windows says \"Windows protected your PC\"", "The installer isn't signed. Choose More info, then Run anyway."], ["Getting a ROM", "It has to be the USA version, copied from a cartridge you own with a cartridge reader. Keep it anywhere on your PC, zipped or not, and the installer looks for it by itself."], ["Why do I need a ROM?", "The art, music and levels belong to Nintendo, so they can't be in the download. The installer takes them from your copy."], ["Where are my saves?", "In %APPDATA%\\sm64ex. This version and SM64 Disposables share the same save file."], ["How do I remove it?", "Delete its folder, which is %LOCALAPPDATA%\\Programs\\SM64 PC unless you picked another one, and the shortcuts."]],
+ "credits": "Built from <a href=\"https://github.com/sm64pc/sm64ex\">sm64ex</a> by its contributors, with their 60 FPS patch. Super Mario 64 belongs to Nintendo. This is a fan project, not made or approved by Nintendo."
+}

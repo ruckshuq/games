@@ -1,0 +1,15 @@
+# Pushing a version tag such as v1.0 puts the installers in dist/ on the Releases page.
+name: Release installers
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --title "Installers ${GITHUB_REF_NAME#v}" --notes "Get the right one from the website: https://ruckshuq.github.io/games/"
+        env:
+          GH_TOKEN: ${{ github.token }}
