@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: gh release create "$GITHUB_REF_NAME" dist/* --title "Installers ${GITHUB_REF_NAME#v}" --notes "Get the right one from the website: https://ruckshuq.github.io/games/"
+      - run: |
+          gh release create "$GITHUB_REF_NAME" dist/* --title "Installers ${GITHUB_REF_NAME#v}" --notes "Get the right one from the website: https://ruckshuq.github.io/games/"
         env:
           GH_TOKEN: ${{ github.token }}
