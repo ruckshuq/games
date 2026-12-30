@@ -1,0 +1,20 @@
+{
+ "name": "GMApeel", "kind": "Tool", "tagline": "Digs the models, scripts and everything else out of Garry's Mod addons.",
+ "colors": {"bg": "#33424c", "deep": "#171d21", "accent": "#ffae4a", "text": "#f1f4f5"},
+ "frame": true,
+ "hero": {"img": "hero.webp", "alt": "GMApeel with an addon's files listed, and a tire, a paint can, a watermelon and a clock floating beside them."},
+ "download": {"label": "Download installer", "url": "https://github.com/ruckshuq/games/releases/download/gmapeel-v1.0.0/gmapeel-setup.exe", "note": "Free. 2.3 MB, for 64-bit Windows 10 or 11."},
+ "about": ["GMApeel finds the workshop addons on your PC, shows you what's inside each one, and extracts the parts you want. It opens .gma files and the older _legacy.bin ones too.", "It's a little utility in the spirit of the old Source modding tools. Real props from your own copy of Garry's Mod float around behind the window, and you can throw them."],
+ "warn_title": "Before you reuse anything:", "warn": "Addons belong to the people who made them. Ask before you re-upload or change their work.",
+ "sections": [{"title": "What it does", "layout": "wide", "items": [
+   {"img": "look.webp", "alt": "A model selected, with its bones, animations and materials listed.", "title": "Look before you extract", "text": "Preview Lua scripts, pictures and model details without unpacking anything."},
+   {"img": "many.webp", "alt": "Five addons selected at once in the addon list.", "title": "Take several at once", "text": "Pick as many addons as you like. Each one gets its own new folder."},
+   {"img": "throw.webp", "alt": "A tire, an oil drum and a gas can floating in the preview panel.", "title": "Throw the props", "text": "Grab one wherever the room shows through. You can also switch them off."},
+   {"img": "setup.webp", "alt": "The GMApeel setup window saying Welcome to GMApeel.", "title": "Easy in, easy out", "text": "Setup needs no administrator rights, and the uninstaller leaves your extracted files alone."}]}],
+ "controls_title": "Shortcuts",
+ "controls": [["Ctrl + O", "Open addon files"], ["Ctrl + F", "Filter files"], ["Ctrl or Shift + click", "Pick several addons"], ["Ctrl + A", "Pick every addon in the list"], ["Space", "Tick or untick a file"], ["F5", "Look for addons again"]],
+ "needs": ["64-bit Windows 10 or 11", "Microsoft Edge WebView2, which Windows 11 and most Windows 10 PCs already have", "Garry's Mod is optional, but it's how GMApeel finds your addons and the props"],
+ "steps": ["Download the installer and run it.", "Accept the license, pick a folder and press Install.", "Pick an addon, tick the kinds of file you want and press Extract."],
+ "help": [["Windows says \"Windows protected your PC\"", "The installer isn't signed. Choose More info, then Run anyway."], ["How do I know my download is the real one?", "Its SHA-256 is fb7b19f1ffd8f054cd8fdb3e45c01d17e93b35491ea32f478ebfc0a4370d8f9c."], ["The models have no textures", "Keep Materials ticked when you extract models."], ["Can I open the models in Blender?", "Not directly. They come out as .mdl files, the way the game uses them, so you need a model decompiler first."], ["How do I remove it?", "Windows Settings, Apps, GMApeel, Uninstall."]],
+ "credits": "GMApeel is an independent, community-made utility. It is not affiliated with, endorsed by or sponsored by Valve Corporation, Facepunch Studios or Garry's Mod, whose names and content belong to their owners. Garry's Mod was created by Garry Newman. Copyright 2026 Goofball125 / Ruskshuq, free to use under the license in the installer."
+}

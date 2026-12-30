@@ -1,8 +1,10 @@
-# Pushing a version tag such as v1.0 puts the installers in dist/ on the Releases page.
+# Pushing a tag puts installers on the Releases page:
+#   v1.0          the Mario installers (the website links to the latest of these)
+#   gmapeel-v1.0  GMApeel (its page links to that exact version, so change the link in games/gmapeel/game.json too)
 name: Release installers
 on:
   push:
-    tags: ["v*"]
+    tags: ["v*", "gmapeel-v*"]
 permissions:
   contents: write
 jobs:
@@ -10,7 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          gh release create "$GITHUB_REF_NAME" dist/* --title "Installers ${GITHUB_REF_NAME#v}" --notes "Get the right one from the website: https://ruckshuq.github.io/games/"
+      - if: startsWith(github.ref_name, 'v')
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/sm64-*.exe --title "Installers ${GITHUB_REF_NAME#v}" --notes "Get the right one from the website: https://ruckshuq.github.io/games/"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: startsWith(github.ref_name, 'gmapeel-v')
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/gmapeel-setup.exe --latest=false --title "GMApeel ${GITHUB_REF_NAME#gmapeel-v}" --notes "Digs the models, scripts and everything else out of Garry's Mod addons. SHA-256: $(sha256sum dist/gmapeel-setup.exe | cut -d' ' -f1)"
         env:
           GH_TOKEN: ${{ github.token }}
